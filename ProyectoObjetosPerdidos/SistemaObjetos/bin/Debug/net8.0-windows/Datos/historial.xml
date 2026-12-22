@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHistorial xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Historial>
+    <Id>1</Id>
+    <IdObjeto>0</IdObjeto>
+    <Accion>Inicio de sesión</Accion>
+    <IdUsuario>2</IdUsuario>
+    <Fecha>2026-12-22T07:44:56.5773427-04:00</Fecha>
+    <Detalle>encargado</Detalle>
+    <EstadoObjeto />
+  </Historial>
+</ArrayOfHistorial>

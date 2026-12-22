@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>SistemaObjetos</RootNamespace>
+    <AssemblyName>SistemaObjetos</AssemblyName>
+    <Title>Sistema Inteligente de Objetos Perdidos y Encontrados</Title>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Recursos\logo_upds.jpg" LogicalName="logo_upds.jpg" />
+  </ItemGroup>
+
+</Project>

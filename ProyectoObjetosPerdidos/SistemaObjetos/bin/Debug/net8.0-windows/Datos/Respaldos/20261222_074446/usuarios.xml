@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfUsuario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Usuario>
+    <Id>1</Id>
+    <NombreUsuario>admin</NombreUsuario>
+    <NombreCompleto>Administrador</NombreCompleto>
+    <Sal>RMzFHlKGnDUhewtL5rx17A==</Sal>
+    <ClaveHash>Yis3q+Qa5msLpPsyVQ0NHA3/7Pxbku7cBqeVVfLapUw=</ClaveHash>
+    <Rol>Administrador</Rol>
+    <Activo>true</Activo>
+  </Usuario>
+  <Usuario>
+    <Id>2</Id>
+    <NombreUsuario>encargado</NombreUsuario>
+    <NombreCompleto>Encargado de objetos</NombreCompleto>
+    <Sal>j9/oiZ25RHD2d/1nfh/gbQ==</Sal>
+    <ClaveHash>VQjjEQfQnSRpwEzoBROHDN7e/dWe4cbHun1N277V6ww=</ClaveHash>
+    <Rol>Encargado</Rol>
+    <Activo>true</Activo>
+  </Usuario>
+</ArrayOfUsuario>
